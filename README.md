@@ -1,24 +1,17 @@
-# 🩺 Track-Well – Your Personal Health Companion
+ 🩺 Track-Well – Your Personal Health Companion
+Track-Well is a web-based health platform that helps users monitor their physical and mental health through symptom tracking, lifestyle analysis, and personalized health recommendations. It also connects users with doctors for online or offline consultations based on the severity of their condition.
 
-**Track-Well** is a web-based health platform that helps users monitor their physical and mental health through symptom tracking, lifestyle analysis, and personalized health recommendations. It also connects users with doctors for online or offline consultations based on the severity of their condition.
+ 
 
-> ⚠️ **Note:** GitHub does not support PHP execution. To view the website correctly, you must run it on a local server (like XAMPP or WAMP). Sample output screenshots are available under the `tag/` folder for reference.
+ 
 
----
-
-## 🔗 Run Locally
-
-To run the project locally: 
-http://localhost/demo2/index.php
-### 🛠 Tech Stack
-
-- **Frontend**: HTML, CSS, JavaScript  
-- **Backend**: PHP  
+- Frontend: HTML, CSS, JavaScript  
+- Backend: PHP  
 - **Database**: MySQL  
 
----
+ 
 
-## ✨ Features
+  ✨ Features
 
 - Symptom and mental health questionnaires  
 - Severity detection algorithm  
@@ -28,9 +21,9 @@ http://localhost/demo2/index.php
 
 ---
 
-## 🚀 Getting Started
+ 🚀 Getting Started
 
-### **1. Clone the Repository**
+ **1. Clone the Repository**
 
 ```bash
 git clone https://github.com/your-username/track-well.git
@@ -78,8 +71,3 @@ Neelima L
 Olive Chaitanya M
 Praneeth P
 Harshith Reddy S
-
-👤 Author
-
-Neelima Lakshmisetti
-Passionate about health-tech and web development.
